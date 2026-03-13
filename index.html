@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>2025年315晚会分析简报 | 网页展示</title>
+  <style>
+    :root{
+      --primary:#c62828;
+      --secondary:#1e3a8a;
+      --bg:#f8f9fb;
+      --text:#1f2937;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --border:#e5e7eb;
+      --accent:#f59e0b;
+    }
+    *{box-sizing:border-box;}
+    body{
+      margin:0; background:var(--bg); color:var(--text);
+      font-family: "PingFang SC","Microsoft YaHei",sans-serif;
+      line-height:1.6;
+    }
+    header{
+      background:linear-gradient(135deg,#c62828 0%,#f43f5e 60%,#f59e0b 100%);
+      color:#fff; padding:36px 20px;
+      text-align:center;
+    }
+    header h1{margin:0 0 8px; font-size:28px;}
+    header p{margin:0; opacity:.95;}
+    .container{max-width:1100px; margin:24px auto; padding:0 16px;}
+    .grid{display:grid; gap:16px;}
+    .grid-2{grid-template-columns:repeat(2,1fr);}
+    .grid-3{grid-template-columns:repeat(3,1fr);}
+    @media (max-width:900px){.grid-2,.grid-3{grid-template-columns:1fr;}}
+    .card{
+      background:var(--card); border:1px solid var(--border);
+      border-radius:12px; padding:18px 18px 16px;
+      box-shadow:0 4px 12px rgba(0,0,0,.05);
+    }
+    .section-title{
+      margin:28px 0 12px; font-size:20px;
+      color:var(--secondary); display:flex; align-items:center; gap:8px;
+    }
+    .badge{display:inline-block; padding:4px 8px; border-radius:6px; background:#fee2e2; color:#991b1b; font-size:12px;}
+    .tag{display:inline-block; padding:4px 8px; border-radius:6px; background:#e0f2fe; color:#075985; font-size:12px; margin-right:6px;}
+    .list{padding-left:18px; margin:8px 0;}
+    .list li{margin:6px 0;}
+    .highlight{border-left:4px solid var(--primary); padding-left:10px;}
+    .muted{color:var(--muted);}
+    footer{margin:36px 0 40px; text-align:center; color:var(--muted); font-size:13px;}
+    .timeline{border-left:2px solid #e5e7eb; padding-left:12px; margin-top:10px;}
+    .timeline-item{margin:12px 0;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>2025年“3·15”晚会分析简报</h1>
+    <p>主题：共铸诚信 提振消费｜聚焦食品安全、公共安全、金融安全、数字经济</p>
+  </header>
+
+  <div class="container">
+    <!-- 概况 -->
+    <div class="section-title">一、晚会概况</div>
+    <div class="card">
+      <p class="highlight">
+        2025年中央广播电视总台第35届“3·15”晚会于3月15日20点在央视财经频道现场直播，
+        主题为“共铸诚信 提振消费”，由最高人民法院、最高人民检察院、国家互联网信息办公室等
+        13个部门机构与中央广播电视总台联合主办。
+      </p>
+    </div>
+
+    <!-- 曝光主题分析 -->
+    <div class="section-title">二、曝光主题分析</div>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>2.1 卫生用品翻新黑产链 <span class="badge">高风险</span></h3>
+        <ul class="list">
+          <li>梁山希希纸制品公司收购本应销毁的不合格产品。</li>
+          <li>翻新卫生巾与婴儿纸尿裤残次品二次倒卖。</li>
+          <li>一次性内裤徒手制作、不灭菌等问题严重。</li>
+        </ul>
+        <p class="muted">行业影响：系统性安全隐患，直接威胁消费者健康，尤其婴幼儿群体。</p>
+      </div>
+      <div class="card">
+        <h3>2.2 家电维修行业乱收费</h3>
+        <ul class="list">
+          <li>啄木鸟平台存在“小病大修、没病乱修”。</li>
+          <li>收费不透明，诱导消费，客服推诿。</li>
+          <li>平台监管缺失。</li>
+        </ul>
+        <p class="muted">行业影响：服务行业诚信缺失，损害消费者权益与公信力。</p>
+      </div>
+      <div class="card">
+        <h3>2.3 水产加工行业非法添加</h3>
+        <ul class="list">
+          <li>湛江、连云港相关企业违规添加保水剂。</li>
+          <li>“保水/泡药”提升口感、延长保质期并增重。</li>
+          <li>“包冰增重”现象显著。</li>
+        </ul>
+        <p class="muted">行业影响：食品安全再度敲响警钟。</p>
+      </div>
+      <div class="card">
+        <h3>2.4 数字经济领域灰色产业链</h3>
+        <ul class="list">
+          <li>企业利用爬虫技术非法获取隐私数据。</li>
+          <li>“精准获客”大数据软件泛滥。</li>
+          <li>AI机器人外呼骚扰与虚假抽奖陷阱。</li>
+        </ul>
+        <p class="muted">行业影响：侵犯隐私权，扰乱市场秩序。</p>
+      </div>
+      <div class="card">
+        <h3>2.5 五金市场安全隐患</h3>
+        <ul class="list">
+          <li>多地市场售卖“非标电线电缆”。</li>
+          <li>不符合国家标准，安全隐患突出。</li>
+        </ul>
+        <p class="muted">行业影响：可能引发电气火灾，危及生命财产安全。</p>
+      </div>
+      <div class="card">
+        <h3>2.6 餐饮行业卫生问题</h3>
+        <ul class="list">
+          <li>“浆小白”预制食品无标识。</li>
+          <li>华莱士后厨苍蝇蟑螂问题突出。</li>
+          <li>锅圈食汇被投诉食品虫害与变质。</li>
+        </ul>
+        <p class="muted">行业影响：直接影响消费者健康与行业形象。</p>
+      </div>
+    </div>
+
+    <!-- 监管动作 -->
+    <div class="section-title">三、监管动作分析</div>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>3.1 国家层面监管响应</h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="tag">市场监管总局</span>
+            连夜部署执法行动，依法从严从快处置曝光问题，及时向社会公布。
+          </div>
+          <div class="timeline-item">
+            <span class="tag">工信部</span>
+            责令关停涉事线路，清理外呼软件信息，强化监督检查。
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>3.2 地方监管部门行动</h3>
+        <ul class="list">
+          <li>山东：查封涉事企业，控制负责人，开展取证。</li>
+          <li>广东湛江：查封原料与成品，责令停止销售并召回。</li>
+          <li>河南：联合执法处置不灭菌一次性内裤企业。</li>
+          <li>广西/贵州：查封非标电线电缆并抽检。</li>
+          <li>甘肃秦州：检查经营主体273户。</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 企业应对 -->
+    <div class="section-title">四、企业应对分析</div>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>4.1 积极整改型</h3>
+        <ul class="list">
+          <li>啄木鸟：公开道歉，建立三级投诉机制，48小时响应。</li>
+          <li>杨铭宇黄焖鸡：涉事门店永久关闭，全国门店排查。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>4.2 澄清说明型</h3>
+        <ul class="list">
+          <li>护舒宝：澄清曝光不涉及该品牌。</li>
+          <li>苏菲：曝光包装为旧包装，非现产。</li>
+          <li>Babycare：称涉事为仿冒产品，追查处理。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>4.3 配合调查型</h3>
+        <ul class="list">
+          <li>借贷宝：成立整改小组，配合警方。</li>
+          <li>兑吧：启动专项小组，全面核查整改。</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 综合分析 -->
+    <div class="section-title">五、综合分析与建议</div>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>5.1 行业发展趋势</h3>
+        <ol class="list">
+          <li>监管趋严，执法精准。</li>
+          <li>企业透明度提升。</li>
+          <li>技术赋能质量管控。</li>
+          <li>消费者维权意识增强。</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>5.2 企业应对建议</h3>
+        <ol class="list">
+          <li>健全质量管理体系，严格标准。</li>
+          <li>加强内部管理与培训。</li>
+          <li>主动承担社会责任。</li>
+          <li>建立快速响应机制。</li>
+          <li>与监管部门密切协作。</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>5.3 消费者维权建议</h3>
+        <ol class="list">
+          <li>提高辨别能力，选择正规渠道。</li>
+          <li>保留消费凭证。</li>
+          <li>及时举报投诉。</li>
+          <li>理性消费，不盲信营销。</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>六、结语</h3>
+        <p>
+          晚会曝光问题凸显市场乱象，也体现监管决心。企业应诚信经营、强化管理，
+          消费者提升维权意识，共同营造安全、诚信的消费环境，实现“共铸诚信 提振消费”的目标。
+        </p>
+      </div>
+    </div>
+
+    <footer>© 2025 315晚会分析简报｜网页展示版</footer>
+  </div>
+</body>
+</html>
